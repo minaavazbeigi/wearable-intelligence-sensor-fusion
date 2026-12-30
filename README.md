@@ -158,4 +158,4 @@ Dataset page: https://archive.ics.uci.edu/dataset/240/human+activity+recognition
 
 ## Disclaimer
 
-This repository is an independent educational portfolio project. It is not affiliated with the UCI Machine Learning Repository or Constructor University, and it does not claim a novel model architecture.
+This repository is an independent educational portfolio project. It is not affiliated with the UCI Machine Learning Repository, and it does not claim a novel model architecture.
